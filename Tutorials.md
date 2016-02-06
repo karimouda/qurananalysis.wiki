@@ -17,6 +17,8 @@ The next step is to call this function which will reload all data models in memo
 Please note that this will take around 1 minute and requires much memory, if you don't need the whole data model you may reuse code fragments from QA instead
 
 
+
+
 ## Tutorial #1 - Printing verses from the Quran
 The code below will print the second verse in the second chapter in the Quran
 
@@ -34,6 +36,8 @@ The code below will print the second verse in the second chapter in the Quran
 **Output**: ذلك الكتاب لا ريب ۛ فيه ۛ هدى للمتقين
 
 > Note: for other model names/key to use for the function above, please read "Appendix E - Data Models" in the [Thesis](https://www.researchgate.net/publication/282648776_QuranAnalysis_A_Semantic_Search_and_Intelligence_System_for_the_Quran)
+
+
 
 
 ## Tutorial #2 - Reading QAC (Quranic Arabic Corpus) Data Model
@@ -89,41 +93,44 @@ The code below will print QAC information for the first word in the second verse
 
 > `)`
 
+
+
 ## Tutorial #3 - Retrieving QA Ontology Concepts
+
 The code below will print the entry of the first concept from QA ontology data model
 
-// please note that you read any other memory model by passing a RegExp expression as a parameter to getAPCIterator, also you can choose specific ceoncept by using a name in the parameter below instead of ".\*"
+> please note that you read any other memory model by passing a RegExp expression as a parameter to getAPCIterator, also you can choose specific ceoncept by using a name in the parameter below instead of ".\*"
 
-    `$qaOntologyConceptsIterator = getAPCIterator("ALL\/MODEL_QA_ONTOLOGY\/CONCEPTS\/.*");`
-
-
-     `foreach($qaOntologyConceptsIterator as $conceptsCursor )`
-
-     `{`
-
-     	`$conceptNameID = getEntryKeyFromAPCKey($conceptsCursor['key']);`
+    $qaOntologyConceptsIterator = getAPCIterator("ALL\/MODEL_QA_ONTOLOGY\/CONCEPTS\/.*");
 
 
-     	`$conceptArr = $conceptsCursor['value'];`
+     foreach($qaOntologyConceptsIterator as $conceptsCursor )
+
+     {
+
+     	$conceptNameID = getEntryKeyFromAPCKey($conceptsCursor['key']);
 
 
-    	`$conceptLabelAR = $conceptArr['label_ar'];`
+     	$conceptArr = $conceptsCursor['value'];
 
-     	`$conceptLabelEN = $conceptArr['label_en'];`
 
-     	`$conceptFrequency = $conceptArr['frequency'];`
+    	$conceptLabelAR = $conceptArr['label_ar'];
 
-     	`$conceptWeight = $conceptArr['weight'];`
+     	$conceptLabelEN = $conceptArr['label_en'];
 
-     	
+     	$conceptFrequency = $conceptArr['frequency'];
 
-     	`preprint_r($conceptArr);`
+     	$conceptWeight = $conceptArr['weight'];
 
      	
 
-     	`break;//only one concept`
+     	preprint_r($conceptArr);
 
-     `}`
+     	
+
+     	break;//only one concept
+
+     }
 
 **Output**
 
@@ -144,5 +151,8 @@ The code below will print the entry of the first concept from QA ontology data m
     [long_description_en] => 
     [long_description_ar] => 
     [is_qurana_ngram_concept] => 1
+
+
+
 
 ## Tutorial #4 - Retrieving Wordnet Entries
