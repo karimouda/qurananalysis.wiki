@@ -22,20 +22,22 @@ Please note that this will take around 1 minute and requires much memory, if you
 ## Tutorial #1 - Printing verses from the Quran
 The code below will print the second verse in the second chapter in the Quran
 
-> `require_once("PATH_TO_FILE/global.settings.php");`
+    require_once("PATH_TO_FILE/global.settings.php");
 
-> `$lang = "AR";`
+    $lang = "AR";
 
-> `loadModels("", $lang);`
+    loadModels("", $lang);
 
 
-> `$QURAN_TEXT = getModelEntryFromMemory($lang, "MODEL_CORE", "QURAN_TEXT", "");`
+    $QURAN_TEXT = getModelEntryFromMemory($lang, "MODEL_CORE", "QURAN_TEXT", "");
 
-> `preprint_r($QURAN_TEXT[1][1]);`
+    preprint_r($QURAN_TEXT[1][1]);
 
-**Output**: ذلك الكتاب لا ريب ۛ فيه ۛ هدى للمتقين
+**Output**:
 
-> Note: for other model names/key to use for the function above, please read "Appendix E - Data Models" in the [Thesis](https://www.researchgate.net/publication/282648776_QuranAnalysis_A_Semantic_Search_and_Intelligence_System_for_the_Quran)
+    ذلك الكتاب لا ريب ۛ فيه ۛ هدى للمتقين
+
+Note: for other model names/key to use for the function above, please read "Appendix E - Data Models" in the [Thesis](https://www.researchgate.net/publication/282648776_QuranAnalysis_A_Semantic_Search_and_Intelligence_System_for_the_Quran)
 
 
 
@@ -43,56 +45,56 @@ The code below will print the second verse in the second chapter in the Quran
 ## Tutorial #2 - Reading QAC (Quranic Arabic Corpus) Data Model
 The code below will print QAC information for the first word in the second verse in the second chapter in the Quran
 
-> `require_once("PATH_TO_FILE/global.settings.php");`
+    require_once("PATH_TO_FILE/global.settings.php");
 
-> `$lang = "AR";`
+    $lang = "AR";
 
-> `loadModels("", $lang);`
+    loadModels("", $lang);
 
 
-> `$location = "1:1:1";`
+    $location = "1:1:1";
 
-> `$qacMasterTableEntry = getModelEntryFromMemory("AR","MODEL_QAC","QAC_MASTERTABLE",$location);`
+    $qacMasterTableEntry = getModelEntryFromMemory("AR","MODEL_QAC","QAC_MASTERTABLE",$location);
 
-> `preprint_r($qacMasterTableEntry);`
+    preprint_r($qacMasterTableEntry);
 
 **Output**
-> `Array`
-> `(`
->     `[0] => Array`
->         `(`
->             `[FORM_EN] => bi`
->             `[FORM_AR] => بِ`
->             `[TAG] => P`
->             `[SEGMENT_INDEX] => 1`
->             `[FEATURES] => Array`
->                 `(`
->                     `[PREFIX] => -1`
->                     `[bi+] => -1`
->                 `)`
 
->         `)`
+    Array
+    (
+    [0] =>1,"Array
+        (
+            [FORM_EN] =>1,"bi
+            [FORM_AR] =>1,"بِ
+            [TAG] =>1,"P
+            [SEGMENT_INDEX] =>1,"1
+            [FEATURES] =>1,"Array
+                (
+                    [PREFIX] =>1,"-1
+                    [bi+] =>1,"-1
+                )
 
->     `[1] => Array`
->         `(`
->             `[FORM_EN] => somi`
->             `[FORM_AR] => سْمِ`
->             `[TAG] => N`
->             `[SEGMENT_INDEX] => 2`
->             `[FEATURES] => Array`
->                 `(`
->                     `[STEM] => -1`
->                     `[POS] => N`
->                     `[LEM] => ٱسْم`
->                     `[ROOT] => سمو`
->                     `[M] => -1`
->                     `[GEN] => -1`
->                 `)`
+        )
 
->         `)`
+    [1] =>1,"Array
+        (
+            [FORM_EN] =>1,"somi
+            [FORM_AR] =>1,"سْمِ
+            [TAG] =>1,"N
+            [SEGMENT_INDEX] =>1,"2
+            [FEATURES] =>1,"Array
+                (
+                    [STEM] =>1,"-1
+                    [POS] =>1,"N
+                    [LEM] =>1,"ٱسْم
+                    [ROOT] =>1,"سمو
+                    [M] =>1,"-1
+                    [GEN] =>1,"-1
+                )
 
-> `)`
+        )
 
+)
 
 
 ## Tutorial #3 - Retrieving QA Ontology Concepts
@@ -227,4 +229,3 @@ The code below will print all words in Wordnet
 
     // print all words in wordnet
     preprint_r(array_keys($MODEL_WORDNET['INDEX']));
-
