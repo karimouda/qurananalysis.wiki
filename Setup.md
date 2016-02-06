@@ -3,13 +3,12 @@
 ## **Prerequisits**
 
 -LAMP server (Apache/PHP 5.4.6+)
--3GB Memory 
- (since all data models are loaded in memory)
+-3GB Memory (since all data models are loaded in memory)
 -APC installed
 -php.ini settings
--- apc.shm_size = 512
--- max_execution_time = 600
--- memory_limit = 3048M 
+- apc.shm_size = 512
+- max_execution_time = 600
+- memory_limit = 3048M 
 
 ## Steps
 - Restart server after confirguration
