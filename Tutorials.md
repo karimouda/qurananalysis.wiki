@@ -171,9 +171,6 @@ The code retrieve a wordnet entry for a specific word
     loadModels("", $lang);
 
 
-    // print all words in wordnet
-    preprint_r(array_keys($MODEL_WORDNET['INDEX']));
-
     // get all information about "Egypt" from wordnet
     $wordNetEntry = getWordnetEntryByWordString("egypt");
 
@@ -182,9 +179,9 @@ The code retrieve a wordnet entry for a specific word
 
 **Output**
 
-Array
-(
-    [SYNONYMS] => Array
+    Array
+    (
+        [SYNONYMS] => Array
         (
             [noun] => Array
                 (
@@ -193,7 +190,6 @@ Array
                     [3] => Arab Republic of Egypt
                     [4] => United Arab Republic
                 )
-
         )
 
     [SEMANTIC_TYPES] => Array
@@ -226,3 +222,9 @@ Array
 .
 .
 .
+
+The code below will print all words in Wordnet
+
+    // print all words in wordnet
+    preprint_r(array_keys($MODEL_WORDNET['INDEX']));
+
