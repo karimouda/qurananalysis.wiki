@@ -61,8 +61,8 @@ The code below will print QAC information for the first word in the second verse
             `[SEGMENT_INDEX] => 1`
             `[FEATURES] => Array`
                 `(`
-                    `[PREFIX] => -1`
-                    `[bi+] => -1`
+                    `[PREFIX] => \-1`
+                    `[bi+] => \-1`
                 `)`
 
         `)`
@@ -90,7 +90,8 @@ The code below will print QAC information for the first word in the second verse
 # Tutorial #3 - Retrieving QA Ontology Concepts
 The code below will print the entry of the first concept from QA ontology data model
 
-// please note that you read any other memory model by passing a RegExp expression as a parameter to getAPCIterator, also you can choose specific ceoncept by using a name in the parameter below instead of ".*"
+// please note that you read any other memory model by passing a RegExp expression as a parameter to getAPCIterator, also you can choose specific ceoncept by using a name in the parameter below instead of ".\*"
+
 `$qaOntologyConceptsIterator = getAPCIterator("ALL\/MODEL_QA_ONTOLOGY\/CONCEPTS\/.*");`
 
 `foreach($qaOntologyConceptsIterator as $conceptsCursor )`
