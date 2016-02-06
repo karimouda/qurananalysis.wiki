@@ -172,14 +172,14 @@ The code below will print the entry of the first concept from QA ontology data m
 
 
 ## Tutorial #4 - Retrieving Wordnet Entries
-The code retrieve a wordnet entry for a specific word
+
+The code below retrieves the Wordnet entry for the word "Egypt"
 
     require_once("PATH_TO_FILE/global.settings.php");
 
     $lang = "AR";
 
     loadModels("", $lang);
-
 
     // get all information about "Egypt" from wordnet
     $wordNetEntry = getWordnetEntryByWordString("egypt");
@@ -238,3 +238,5 @@ The code below will print all words in Wordnet
     // print all words in wordnet
     preprint_r(array_keys($MODEL_WORDNET['INDEX']));
 ***
+
+All code snippets in this page can be found in [codescratch.php](https://github.com/karimouda/qurananalysis/blob/master/admin/codescratch.php)
