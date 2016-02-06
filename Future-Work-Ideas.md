@@ -15,8 +15,13 @@ Some ideas for researchers and developers which can be based on QA
 - Verse PoS Tagger: the user will enter verse text and get it PoS-tagged using QAC annotations.
 - Statistics about PoS tags distribution in the Quran
 - Word-by-word translation and transliteration mapping page
-- Verse similarity (similar to the one in TextMiningTheQuran.com)
-- Showing and searching verses by PoS Particles (http://corpus.quran.com/documentation/tagset.jsp) such as INTG or VOC where you can groups verses by dialogue types 
+- Verse similarity (similar to the one in TextMiningTheQuran.com) + Bipartite graph between similar verses and chapters
+- Showing and searching verses by PoS Particles (http://corpus.quran.com/documentation/tagset.jsp) such as INTG or VOC where you can groups verses by dialogue types (ex: list all orders from Allah - the DO's and DON'Ts)
+- Soundex for the Quran (can help in query spelling suggestion)
+- Show context for each word in different locations (ex: حظ can mean "fortune" or "share" in different verses)
+- Search, show or group verses by dialogues (ex: show all verses that are dialogues between Allah and a specific prophet)
+- Experimenting the result of using Machine Learning & Topic Modelling (from Hadith text) for ontology extraction and enrichment
+
 
 
 More details can be found in section 9.2 Future Work in the 
