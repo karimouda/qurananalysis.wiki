@@ -16,6 +16,7 @@ Some ideas for researchers and developers which can be based on QA
 - Statistics about PoS tags distribution in the Quran
 - Word-by-word translation and transliteration mapping page
 - Verse similarity (similar to the one in TextMiningTheQuran.com)
+- Showing and searching verses by PoS Particles (http://corpus.quran.com/documentation/tagset.jsp) such as INTG or VOC where you can groups verses by dialogue types 
 
 
 More details can be found in section 9.2 Future Work in the 
