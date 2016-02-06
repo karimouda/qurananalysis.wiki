@@ -115,25 +115,22 @@ The code below will print the entry of the first concept from QA ontology data m
 
 **Output**
 
-> > `Array`
-> > `(`
-> >    `[type] => instance`
-> >    `[label_ar] => حملة العرش من الملائكة`
-> >    `[label_en] => those who carry the throne of allah among the angels`
-> >    `[frequency] => `
-> >    `[weight] => `
-> >    `[pos] => `
-> >    `[transliteration] => `
-> >    `[lemma] => `
-> >    `[root] => `
-> >    `[meaning_wordnet_en] => `
-> >    `[meaning_wordnet_translated_ar] => `
-> >    `[dbpedia_link] => `
-> >    `[wikipedia_link] => `
-> >    `[image_url] => `
-> >    `[long_description_en] => `
-> >    `[long_description_ar] => `
-> >    `[is_qurana_ngram_concept] => 1`
-> > `)`
+    [type] => instance
+    [label_ar] => حملة العرش من الملائكة
+    [label_en] => those who carry the throne of allah among the angels
+    [frequency] => 
+    [weight] => 
+    [pos] => 
+    [transliteration] => 
+    [lemma] => 
+    [root] => 
+    [meaning_wordnet_en] => 
+    [meaning_wordnet_translated_ar] => 
+    [dbpedia_link] => 
+    [wikipedia_link] => 
+    [image_url] => 
+    [long_description_en] => 
+    [long_description_ar] => 
+    [is_qurana_ngram_concept] => 1
 
 ## Tutorial #4 - Retrieving Wordnet Entries
