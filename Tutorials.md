@@ -50,41 +50,62 @@ The code below will print QAC information for the first word in the second verse
 
 `preprint_r($qacMasterTableEntry);`
 
-**Output**:
-Array
-(
-    [0] => Array
-        (
-            [FORM_EN] => bi
-            [FORM_AR] => بِ
-            [TAG] => P
-            [SEGMENT_INDEX] => 1
-            [FEATURES] => Array
-                (
-                    [PREFIX] => -1
-                    [bi+] => -1
-                )
+**Output**
+`Array`
+`(`
+    `[0] => Array`
+        `(`
+            `[FORM_EN] => bi`
+            `[FORM_AR] => بِ`
+            `[TAG] => P`
+            `[SEGMENT_INDEX] => 1`
+            `[FEATURES] => Array`
+                `(`
+                    `[PREFIX] => -1`
+                    `[bi+] => -1`
+                `)`
 
-        )
+        `)`
 
-    [1] => Array
-        (
-            [FORM_EN] => somi
-            [FORM_AR] => سْمِ
-            [TAG] => N
-            [SEGMENT_INDEX] => 2
-            [FEATURES] => Array
-                (
-                    [STEM] => -1
-                    [POS] => N
-                    [LEM] => ٱسْم
-                    [ROOT] => سمو
-                    [M] => -1
-                    [GEN] => -1
-                )
+    `[1] => Array`
+        `(`
+            `[FORM_EN] => somi`
+            `[FORM_AR] => سْمِ`
+            `[TAG] => N`
+            `[SEGMENT_INDEX] => 2`
+            `[FEATURES] => Array`
+                `(`
+                    `[STEM] => -1`
+                    `[POS] => N`
+                    `[LEM] => ٱسْم`
+                    `[ROOT] => سمو`
+                    `[M] => -1`
+                    `[GEN] => -1`
+                `)`
 
-        )
+        `)`
 
-)
+`)`
 
-# Tutorial #3 - Reading QAC (Quranic Arabic Corpus)
+# Tutorial #3 - Retrieving QA Ontology Concepts
+The code below will print the entry of the first concept from QA ontology data model
+
+// please note that you read any other memory model by passing a RegExp expression as a parameter to getAPCIterator, also you can choose specific ceoncept by using a name in the parameter below instead of ".*"
+`$qaOntologyConceptsIterator = getAPCIterator("ALL\/MODEL_QA_ONTOLOGY\/CONCEPTS\/.*");`
+
+`foreach($qaOntologyConceptsIterator as $conceptsCursor )`
+`{`
+	`$conceptNameID = getEntryKeyFromAPCKey($conceptsCursor['key']);`
+
+	`$conceptArr = $conceptsCursor['value'];`
+
+
+	`$conceptLabelAR = $conceptArr['label_ar'];`
+	`$conceptLabelEN = $conceptArr['label_en'];`
+	`$conceptFrequency = $conceptArr['frequency'];`
+	`$conceptWeight = $conceptArr['weight'];`
+	
+	`preprint_r($conceptArr);`
+	
+	`break;//only one concept`
+`}`
