@@ -94,24 +94,36 @@ The code below will print the entry of the first concept from QA ontology data m
 
 // please note that you read any other memory model by passing a RegExp expression as a parameter to getAPCIterator, also you can choose specific ceoncept by using a name in the parameter below instead of ".\*"
 
-> `$qaOntologyConceptsIterator = getAPCIterator("ALL\/MODEL_QA_ONTOLOGY\/CONCEPTS\/.*");`
-
-> `foreach($qaOntologyConceptsIterator as $conceptsCursor )`
-> `{`
-> 	`$conceptNameID = getEntryKeyFromAPCKey($conceptsCursor['key']);`
-
-> 	`$conceptArr = $conceptsCursor['value'];`
+    `$qaOntologyConceptsIterator = getAPCIterator("ALL\/MODEL_QA_ONTOLOGY\/CONCEPTS\/.*");`
 
 
-> 	`$conceptLabelAR = $conceptArr['label_ar'];`
-> 	`$conceptLabelEN = $conceptArr['label_en'];`
-> 	`$conceptFrequency = $conceptArr['frequency'];`
-> 	`$conceptWeight = $conceptArr['weight'];`
-> 	
-> 	`preprint_r($conceptArr);`
-> 	
-> 	`break;//only one concept`
-> `}`
+     `foreach($qaOntologyConceptsIterator as $conceptsCursor )`
+
+     `{`
+
+     	`$conceptNameID = getEntryKeyFromAPCKey($conceptsCursor['key']);`
+
+
+     	`$conceptArr = $conceptsCursor['value'];`
+
+
+    	`$conceptLabelAR = $conceptArr['label_ar'];`
+
+     	`$conceptLabelEN = $conceptArr['label_en'];`
+
+     	`$conceptFrequency = $conceptArr['frequency'];`
+
+     	`$conceptWeight = $conceptArr['weight'];`
+
+     	
+
+     	`preprint_r($conceptArr);`
+
+     	
+
+     	`break;//only one concept`
+
+     `}`
 
 **Output**
 
