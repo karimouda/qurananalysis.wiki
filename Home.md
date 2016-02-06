@@ -1,6 +1,5 @@
 **Welcome to the qurananalysis wiki!**
 
-Quran Analysis was released as an opensource project to facilitate Quranic/Arabic research, to boost applications and foster innovation in that area.
 
 Details on how QA was built in addition to deep technical documentation can be found in the Thesis below
 
