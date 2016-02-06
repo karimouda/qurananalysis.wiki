@@ -98,3 +98,110 @@
 * getSharingLinkForQuery
 * phraseArrayToWordsArray
 * getEntryKeyFromAPCKey
+
+**charts.lib.php**
+* textToGraph
+
+**custom.translation.table.lib.php**
+* loadTranslationTable
+* isFoundInTranslationTable
+* tranlstationCleanAndTrim
+* isFoundInTranslationTableArabicKeyword
+* getTranlationEntryByEntryKeyword
+* getTranlationEntryByArabicEntryKeyword
+* addTranslationEntry
+* removeUnacceptedChars
+* persistTranslationTable
+* printTranslationTable
+
+**graph.lib.php**
+* convertConceptIDtoGraphLabel
+* convertWordToConceptID
+* formatEnglishConcept
+* textToGraph
+* createNewConceptObj
+* ontologyTextToD3Graph
+* ontologyToD3Graph
+* ontologyToD3TreemapFlat
+* getTreeNodeChildren
+* ontologyToD3TreemapHierarchical
+
+**microsoft.translator.api.lib.php**
+*translateText
+
+**ontology.lib.php**
+* mapQACPoSToWordnetPoS
+* trimVerb
+* isNounPhrase
+* generateEmptyConceptMetadata
+* getTermArrBySimpleWord
+* addNewConcept
+* printRelation
+* addNewRelation
+* addRelation
+* resolvePronouns
+* flushProperRelations
+* getConceptBySegment
+* getConceptByLemma
+* getConceptTypeFromDescriptionText
+* getWordsByPos
+* loadExcludesByType
+* loadExcludedSynonymssArr
+* getXMLFriendlyString
+* stripOntologyNamespace
+* conceptHasSubclasses
+* conceptHasParentClasses
+* buildRelationHashID
+* isWordPartOfAVerbInVerbIndex
+* handleNewConceptFromRelation
+* doesQuestionIncludesVerb
+* getConceptRichnessScore
+* updateNameInAllRelations
+* getConceptsFoundInText
+
+
+**pos.tagger.lib.php**
+getLexiconItemFromMemory
+printTag
+posTagText
+
+**question.answering.lib.php**
+* answerUserQuestion
+* removeQuestionCluesFromArr
+* getSupportedArabicQuestionTypes
+* getSupportedEnglishQuestionTypes
+* containsQuestionWords
+
+**search.lib.php**
+* getDistanceByCommonUniqueChars
+* getSimilarWords
+* addToInvertedIndex
+* posTagUserQuery
+* extendQueryWordsByDerivations
+* extendQueryWordsByConceptTaxRelations
+* extendQueryByExtractingQACDerviations
+* getScoredDocumentsFromInveretdIndex
+* getStatsByScoringTable
+* getDistributionChartData
+* printResultVerses
+* postResultSuggestions
+* showSuggestions
+* handleEmptyResults
+* searchResultsToWordcloud
+* getStatisticallySginificantWords
+* convertUthamniQueryToSimple
+* wordOrPhraseIsInIndex
+* cleanTransliteratedText
+* getSearchType
+
+**wordnet.lib.php**
+* cleanWordnetCollocation
+* isExcludableSemanticType
+* getSymbolDescriptionFromMappingTable
+* getLexicoSemanticCategories
+* populateIndexArrByPoS
+* getSynsetDataByPoS
+* getLongPoSName
+* loadWordnet
+* getWordnetEntryByWordString
+* getGlossaryFirstPart
