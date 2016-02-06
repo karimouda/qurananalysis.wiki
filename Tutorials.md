@@ -101,6 +101,12 @@ The code below will print the entry of the first concept from QA ontology data m
 
 > please note that you read any other memory model by passing a RegExp expression as a parameter to getAPCIterator, also you can choose specific ceoncept by using a name in the parameter below instead of ".\*"
 
+    require_once("PATH_TO_FILE/global.settings.php");
+
+    $lang = "AR";
+
+    loadModels("", $lang);
+
     $qaOntologyConceptsIterator = getAPCIterator("ALL\/MODEL_QA_ONTOLOGY\/CONCEPTS\/.*");
 
 
@@ -156,3 +162,67 @@ The code below will print the entry of the first concept from QA ontology data m
 
 
 ## Tutorial #4 - Retrieving Wordnet Entries
+The code retrieve a wordnet entry for a specific word
+
+    require_once("PATH_TO_FILE/global.settings.php");
+
+    $lang = "AR";
+
+    loadModels("", $lang);
+
+
+    // print all words in wordnet
+    preprint_r(array_keys($MODEL_WORDNET['INDEX']));
+
+    // get all information about "Egypt" from wordnet
+    $wordNetEntry = getWordnetEntryByWordString("egypt");
+
+    preprint_r($wordNetEntry);
+
+
+**Output**
+
+Array
+(
+    [SYNONYMS] => Array
+        (
+            [noun] => Array
+                (
+                    [0] => Egyptian Empire
+                    [1] => Egypt
+                    [3] => Arab Republic of Egypt
+                    [4] => United Arab Republic
+                )
+
+        )
+
+    [SEMANTIC_TYPES] => Array
+        (
+            [noun] => Array
+                (
+                    [0] => Location
+                    [1] => Location
+                )
+
+        )
+
+    [RELATIONSHIPS] => Array
+        (
+            [noun] => Array
+                (
+                    [0] => Array
+                        (
+                            [RELATION] => Instance Hypernym
+                            [WORDS] => Array
+                                (
+                                    [African country] => 1
+                                    [African nation] => 1
+                                )
+
+                            [SEMANTIC_CATEGORY_ID] => 15
+                            [GLOSSARY] =>  any one of the countries occupying the African continent  
+
+                        )
+.
+.
+.
