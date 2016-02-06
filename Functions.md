@@ -127,7 +127,8 @@
 * ontologyToD3TreemapHierarchical
 
 **microsoft.translator.api.lib.php**
-*translateText
+
+* translateText
 
 **ontology.lib.php**
 * mapQACPoSToWordnetPoS
@@ -161,9 +162,9 @@
 
 
 **pos.tagger.lib.php**
-getLexiconItemFromMemory
-printTag
-posTagText
+* getLexiconItemFromMemory
+* printTag
+* posTagText
 
 **question.answering.lib.php**
 * answerUserQuestion
